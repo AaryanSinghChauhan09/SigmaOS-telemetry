@@ -1,6 +1,6 @@
 ---
 name: sigmaos-telemetry-maintenance
-description: Maintain SigmaOS-telemetry (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-telemetry (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-telemetry Maintenance & Parity Skill
