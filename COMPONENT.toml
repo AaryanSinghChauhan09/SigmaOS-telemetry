@@ -3,7 +3,7 @@ name = "SigmaOS-telemetry"
 tier = 2
 stability = "scaffold"
 language = "rust"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Consolidated into SigmaOS-metrics-collection (archived duplicate)"
 upstream = []
 
 [contract]
