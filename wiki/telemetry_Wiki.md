@@ -1,6 +1,6 @@
 # SigmaOS-telemetry Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+Consolidated into SigmaOS-metrics-collection (archived duplicate)
 
 ## Component contract
 
