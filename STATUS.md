@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Consolidated into SigmaOS-metrics-collection (archived duplicate).
+- **Description:** Consolidated into SigmaOS-metrics-collection (archived duplicate)
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-telemetry` · Version `0.1.0` · Kind `debugging` · Category `Debugging`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
