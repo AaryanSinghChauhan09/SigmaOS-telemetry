@@ -4,7 +4,7 @@ Consolidated into SigmaOS-metrics-collection (archived duplicate)
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-telemetry`
 - **Maturity:** Implemented
 - **Language:** rust
 
